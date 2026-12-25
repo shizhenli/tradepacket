@@ -1,0 +1,36 @@
+{
+  "slug": "tradepacket",
+  "siteId": "G09-tradepacket",
+  "brandName": "TradePacket",
+  "tagline": "Subcontractor COI, W-9 & Compliance Tracking",
+  "niche": "Small general contractors tracking subcontractor documents",
+  "siteUrl": "https://shizhenli.github.io",
+  "basePath": "/tradepacket",
+  "ga4MeasurementId": "",
+  "productName": "Subcontractor Document Tracker Pack",
+  "productShortName": "Document Tracker Pack",
+  "productPriceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_3sxxIlo0bPzLvSpsfLqsuY",
+  "supportEmail": "lshizhen56@gmail.com",
+  "serviceOnly": false,
+  "designVariant": "architect-slate",
+  "heroImage": "/images/tradepacket-hero.jpg",
+  "guideSlugs": [
+    "subcontractor-coi-w9-tracking",
+    "retainage-draw-lien-waiver-guide"
+  ],
+  "tools": [
+    "/tools/coi-expiry-checker/",
+    "/tools/retainage-payment-calculator/",
+    "/tools/compliance-readiness-scorer/",
+    "/tools/lien-waiver-checklist/"
+  ],
+  "theme": {
+    "bg": "#F4F7FA",
+    "surface": "#FFFFFF",
+    "ink": "#0F172A",
+    "accent": "#1D4ED8",
+    "accent_soft": "#DBEAFE",
+    "secondary": "#B45309"
+  }
+}

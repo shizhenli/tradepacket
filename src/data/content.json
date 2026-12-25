@@ -1,0 +1,1916 @@
+{
+  "slug": "tradepacket",
+  "siteId": "G09-tradepacket",
+  "brandName": "TradePacket",
+  "designVariant": "architect-slate",
+  "tagline": "Subcontractor COI, W-9 & Compliance Tracking",
+  "siteUrl": "https://tradepacket.github.io",
+  "basePath": "",
+  "ga4MeasurementId": "",
+  "priceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_3sxxIlo0bPzLvSpsfLqsuY",
+  "supportEmail": "lshizhen56@gmail.com",
+  "productName": "Subcontractor Document Tracker Pack",
+  "productShortName": "Document Tracker Pack",
+  "serviceOnly": false,
+  "niche": "Small general contractors tracking subcontractor documents",
+  "hero": {
+    "eyebrow": "COIs, W-9s and waivers for small general contractors",
+    "titleHtml": "Certificates, W-9s and waivers — <em>checked before the draw clears.</em>",
+    "lead": "TradePacket keeps every subcontractor's insurance certificate, tax form, license, waiver and draw status in one offline tracker, so a missing document stops the payment instead of surfacing after an injury or audit.",
+    "primaryCta": "Try the free COI expiry checker",
+    "secondaryCta": "Get the $19 document tracker",
+    "trust": [
+      "Free calculators, no sign-up",
+      "Built for 1–20 sub crews",
+      "Workbook works offline"
+    ],
+    "chip": "Made for residential and light commercial GCs",
+    "badgeLabel": "Sample onboarding check",
+    "badgeValue": "3 gaps",
+    "badgeNote": "on a 6-sub crew · $18.4k draw held",
+    "heroAlt": "Subcontractor compliance folder with COI, W-9 and lien waiver forms on a contractor's desk"
+  },
+  "seo": {
+    "homeTitle": "Subcontractor COI, W-9 & Compliance Calculators | TradePacket",
+    "homeDescription": "Free compliance calculators for small general contractors: check COI and license expiry, calculate retainage draws, score subcontractor onboarding and verify lien waiver paperwork — plus a $19 offline tracker.",
+    "proKitTitle": "TradePacket Subcontractor Document Tracker Pack — $19 Offline Workbook",
+    "proKitDescription": "Track COIs, W-9s, licenses, retainage draws and lien waivers in one offline workbook. Four linked worksheets for subcontractor documents, expiry dates, draw payments and waiver logs. One-time $19.",
+    "guidesTitle": "Subcontractor Compliance, Retainage & Lien Waiver Guides | TradePacket",
+    "guidesDescription": "Practical guides for small general contractors: collect COIs and W-9s before mobilization, calculate retainage draws and keep lien waivers organized."
+  },
+  "pain": {
+    "eyebrow": "A cleaner way to onboard a sub",
+    "title": "From “the COI is in my email somewhere” to a tracked compliance file.",
+    "lead": "Small general contractors do not lose money because they forgot how to build. They lose it when an uninsured sub is on Site 2, a W-9 is missing at year-end, or a waiver is signed after the check has already gone out. TradePacket puts every document and draw in one place before mobilization.",
+    "beforeTag": "Before TradePacket",
+    "beforeTitle": "Chased by email, paid on trust.",
+    "beforeLead": "COIs arrive as attachments, expiry dates live in a calendar that nobody checks, and retainage sits on a spreadsheet that only the bookkeeper understands.",
+    "beforeItems": [
+      "COI expiry dates tracked by memory or a sticky note instead of a renewal calendar.",
+      "W-9s and licenses requested after the sub has already started work.",
+      "Retainage and draw amounts calculated by hand and reconciled after the check clears.",
+      "Lien waivers signed late or missing when the lender asks for the draw package."
+    ],
+    "afterTag": "With TradePacket",
+    "afterTitle": "Verified, dated, ready for the draw.",
+    "afterLead": "You open one tracker, enter each sub's COI, W-9, license, retained amount and waiver status, and see exactly which payment is blocked and what to collect before the next draw.",
+    "afterItems": [
+      "A subcontractor register with contact, trade, W-9 and license status.",
+      "COI and license expiry tracking with a renewal lead window before the project ends.",
+      "Retainage and draw calculations that show the current payment and remaining balance.",
+      "A lien waiver and closeout log that lists missing signatures before funds release."
+    ]
+  },
+  "deliverables": {
+    "head": "What lands in your inbox after checkout",
+    "badges": [
+      "0 monthly fees",
+      "Offline-ready",
+      "Lifetime access"
+    ],
+    "items": [
+      {
+        "icon": "XLSX",
+        "title": "Subcontractor Document Tracker",
+        "description": "Four linked worksheets: Subcontractor Register, COI & License Dates, Draw & Retainage and Waiver Log.",
+        "file": ".xlsx"
+      },
+      {
+        "icon": "CSV",
+        "title": "Subcontractor & Trade Starter",
+        "description": "Editable sub list with trade, contact, W-9, license and insurance fields ready for a new project.",
+        "file": ".csv"
+      },
+      {
+        "icon": "PDF",
+        "title": "Draw Package Checklist",
+        "description": "A print-ready checklist for COIs, W-9s, lien waivers, affidavits and retainage lines.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "PDF",
+        "title": "Retainage & Compliance Formula Card",
+        "description": "A one-page reference for retainage math, expiry windows, draw calculations and onboarding scores.",
+        "file": "PDF"
+      }
+    ]
+  },
+  "workbook": {
+    "eyebrow": "Workbook preview",
+    "title": "See the compliance tracker before you buy it.",
+    "lead": "Click through the four worksheets. This is the same formula-linked structure you get in the Subcontractor Document Tracker Pack — built for a small GC who needs a file ready before the next draw.",
+    "sideEyebrow": "Workbook preview",
+    "sideTitle": "Every sub, every certificate, every draw in one file.",
+    "sideLead": "Start with the register, check expiry dates, calculate the draw and log the waiver before the check goes out.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "linked worksheets in one .xlsx file"
+      },
+      {
+        "value": "0",
+        "label": "monthly fees or subscriptions"
+      }
+    ],
+    "caption": "Also included: a subcontractor starter CSV, a draw package checklist and a one-page retainage and compliance formula card.",
+    "imageAlt": "Illustrated preview of the TradePacket subcontractor compliance workbook with four tabs",
+    "tabs": [
+      {
+        "key": "register",
+        "label": "Subcontractor Register",
+        "sheetTitle": "Subcontractor_Register.xlsx · Oak Street Remodel · Bid 214",
+        "columns": [
+          "Subcontractor",
+          "Trade",
+          "W-9",
+          "License",
+          "Status"
+        ],
+        "numericCols": [],
+        "rows": [
+          [
+            "Harbor Electric LLC",
+            "Electrical",
+            "On file",
+            "EL-44821",
+            "Ready"
+          ],
+          [
+            "Northside Plumbing",
+            "Plumbing",
+            "On file",
+            "PL-20914",
+            "COI pending"
+          ],
+          [
+            "Lakeside Drywall",
+            "Drywall",
+            "Missing",
+            "DW-77120",
+            "Hold"
+          ],
+          [
+            "Cedar Roofing Co.",
+            "Roofing",
+            "On file",
+            "RF-30118",
+            "Ready"
+          ]
+        ],
+        "highlight": [
+          "Project total",
+          "6 trades",
+          "4 W-9s",
+          "5 licenses",
+          "2 holds"
+        ],
+        "footer": "A hold status locks the draw line on the Draw & Retainage tab until the missing document arrives.",
+        "pill": "2 of 6 subs on hold"
+      },
+      {
+        "key": "expiry",
+        "label": "COI & License Dates",
+        "sheetTitle": "COI_License_Dates.xlsx · Oak Street Remodel",
+        "columns": [
+          "Subcontractor",
+          "COI expires",
+          "License expires",
+          "Days left",
+          "Renew by"
+        ],
+        "numericCols": [
+          3
+        ],
+        "rows": [
+          [
+            "Harbor Electric LLC",
+            "Mar 14",
+            "Nov 30",
+            "42",
+            "Feb 12"
+          ],
+          [
+            "Northside Plumbing",
+            "Jan 28",
+            "Aug 08",
+            "−5",
+            "Dec 29"
+          ],
+          [
+            "Lakeside Drywall",
+            "Jun 02",
+            "Mar 19",
+            "122",
+            "May 03"
+          ],
+          [
+            "Cedar Roofing Co.",
+            "Apr 20",
+            "Sep 15",
+            "79",
+            "Mar 21"
+          ]
+        ],
+        "highlight": [
+          "Soonest COI",
+          "Jan 28",
+          "Nov 30",
+          "−5 days",
+          "Dec 29"
+        ],
+        "footer": "Renew-by dates subtract a 30-day lead window from the earliest certificate or license expiry.",
+        "pill": "1 certificate expired"
+      },
+      {
+        "key": "draw",
+        "label": "Draw & Retainage",
+        "sheetTitle": "Draw_Retainage.xlsx · Draw 3 · $84,000 contract",
+        "columns": [
+          "Line",
+          "Contract",
+          "Completed",
+          "Retainage",
+          "Current draw"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Draw 1 · rough-in",
+            "$42,000",
+            "$41,500",
+            "$4,150",
+            "$37,350"
+          ],
+          [
+            "Draw 2 · drywall",
+            "$42,000",
+            "$54,600",
+            "$5,460",
+            "$7,800"
+          ],
+          [
+            "Draw 3 · finish",
+            "$84,000",
+            "$71,400",
+            "$7,140",
+            "$9,800"
+          ],
+          [
+            "Change order 01",
+            "$6,200",
+            "$6,200",
+            "$620",
+            "$5,580"
+          ]
+        ],
+        "highlight": [
+          "Project",
+          "$84,000",
+          "65%",
+          "$7,140",
+          "$9,800"
+        ],
+        "footer": "Retainage is held at 10% of completed work; change orders add to the contract total.",
+        "pill": "$9,800 current draw"
+      },
+      {
+        "key": "waivers",
+        "label": "Waiver Log",
+        "sheetTitle": "Waiver_Log.xlsx · Draw 3 package",
+        "columns": [
+          "Subcontractor",
+          "Waiver type",
+          "Amount",
+          "Signed",
+          "Notary"
+        ],
+        "numericCols": [
+          2
+        ],
+        "rows": [
+          [
+            "Harbor Electric LLC",
+            "Conditional progress",
+            "$18,400",
+            "Yes",
+            "No"
+          ],
+          [
+            "Northside Plumbing",
+            "Conditional progress",
+            "$9,800",
+            "No",
+            "No"
+          ],
+          [
+            "Lakeside Drywall",
+            "Conditional progress",
+            "$7,800",
+            "No",
+            "Yes"
+          ],
+          [
+            "Cedar Roofing Co.",
+            "Final",
+            "$9,800",
+            "Yes",
+            "Yes"
+          ]
+        ],
+        "highlight": [
+          "Draw 3",
+          "4 waivers",
+          "$45,800",
+          "2 signed",
+          "1 notarized"
+        ],
+        "footer": "A draw is not released until the waiver matches the sub, amount and project legal name.",
+        "pill": "2 waivers missing"
+      }
+    ]
+  },
+  "homeFaqs": [
+    {
+      "q": "Will this work for a small general contractor with a handful of subs?",
+      "a": "Yes. The tracker is built for residential and light commercial GCs managing roughly 1–20 active subcontractors. Add rows for each sub and project; the expiry, draw and waiver tabs use the same register."
+    },
+    {
+      "q": "Is TradePacket a subscription or a one-time purchase?",
+      "a": "It is a one-time purchase of $19. There are no monthly fees, per-sub charges or renewals. The free calculators stay free, and the tracker files are yours to keep and use offline."
+    },
+    {
+      "q": "Does it replace my insurance agent or construction attorney?",
+      "a": "No. The tracker organizes the documents and flags dates and gaps; it does not interpret policy language or give legal advice. Your agent confirms coverage and your attorney confirms waiver wording for the project state."
+    },
+    {
+      "q": "Can I use it for both residential and commercial projects?",
+      "a": "Yes. The same register and document logic work for both. Commercial jobs may add more requirements, such as additional insured endorsements or bonding, so use the notes fields for project-specific items."
+    },
+    {
+      "q": "How do I receive the files and what if I get stuck?",
+      "a": "Files are delivered as an instant digital download after checkout. If a file does not open or you are unsure how to map your subcontractor list, email support and we will help you get the tracker running."
+    }
+  ],
+  "pricing": {
+    "eyebrow": "Simple pricing",
+    "title": "One small purchase. A cleaner draw package.",
+    "lead": "Start with the free calculators. When you are ready to stop chasing certificates through email, the tracker is $19 once — and it is yours to keep.",
+    "cardEyebrow": "TradePacket Subcontractor Document Tracker Pack",
+    "cardTitle": "COIs, W-9s, draws and waivers in one offline workbook.",
+    "cardLead": "A complete compliance tracking system for small general contractors: sub register, expiry dates, retainage draws and lien waiver log.",
+    "note": "No subscription. No per-sub fees. Works offline.",
+    "features": [
+      "4-tab Subcontractor Document Tracker (.xlsx)",
+      "Subcontractor & trade starter (.csv) with editable contact and compliance fields",
+      "Draw package checklist with COI, W-9, waiver and affidavit lines",
+      "Retainage and draw model with change orders, previous payments and backcharges",
+      "Print-ready draw checklist + one-page formula card (PDFs)",
+      "Lifetime access, offline use and no monthly fees"
+    ],
+    "cta": "Get the Tracker — $19",
+    "guarantee": "14-day money-back guarantee. If the tracker does not fit your subcontractor workflow, email us within 14 days."
+  },
+  "proKit": {
+    "breadcrumb": "Subcontractor Document Tracker Pack",
+    "heroEyebrow": "TradePacket Subcontractor Document Tracker Pack",
+    "heroTitle": "Know which sub is clear to pay before the draw goes out.",
+    "heroLead": "Stop chasing COIs through email and reconstructing retainage from bank statements. Get one offline workbook that keeps every subcontractor document, expiry date, draw and waiver in sync — built for small general contractors.",
+    "pills": [
+      "Works offline",
+      "Excel, Sheets & Numbers",
+      "Instant download"
+    ],
+    "note": "No monthly fees. No per-sub charges. 14-day money-back guarantee.",
+    "cta": "Get the Tracker — $19",
+    "previewBtn": "Preview the tracker",
+    "previewEyebrow": "Click through the real worksheets",
+    "previewTitle": "See exactly what you are buying.",
+    "previewLead": "Four connected worksheets do the heavy lifting: a subcontractor register, COI and license dates, draw and retainage calculations and a waiver log that shows what is missing.",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "Three steps from a new sub to a clean draw package.",
+    "stepsLead": "Load the project and subs once. After that, each draw is a short update and each new certificate is a date change, not a new spreadsheet.",
+    "steps": [
+      {
+        "title": "Load the subcontractor register",
+        "description": "Enter each sub's trade, contact, W-9 status, license number and current compliance status. The starter CSV gives you a place to collect the details."
+      },
+      {
+        "title": "Track certificate and license expiry",
+        "description": "Record COI and license expiry dates, set a renewal lead window and see which sub needs a new certificate before the project ends or the next draw."
+      },
+      {
+        "title": "Calculate the draw and release waivers",
+        "description": "Enter contract value, change orders, completed percentage and retainage, then log the waiver type, amount and signature before releasing the check."
+      }
+    ],
+    "deliverablesEyebrow": "Your download at a glance",
+    "deliverablesTitle": "Everything included in the $19 tracker.",
+    "deliverablesLead": "Instant digital delivery, no subscription and no special software. Open the files on your laptop, keep them offline and use them on every project.",
+    "compareEyebrow": "Free tools vs Pro Tracker",
+    "compareTitle": "Free calculators check one document. The tracker runs the draw package.",
+    "compareLead": "The free web calculators stay free. The tracker is for contractors who want a repeatable, offline register that remembers every sub, expiry date and waiver.",
+    "compareHead": [
+      "What you need",
+      "Free web tools",
+      "Pro Tracker · $19"
+    ],
+    "compareRows": [
+      [
+        "Subcontractor register",
+        "Not included",
+        "Subcontractor Register tab with trade, W-9, license and status"
+      ],
+      [
+        "COI expiry",
+        "Check one certificate and license window",
+        "COI & License Dates tab with days left and renew-by date by sub"
+      ],
+      [
+        "Retainage and draws",
+        "Calculate one draw and retainage amount",
+        "Draw & Retainage tab with contract, change orders, completed % and balance"
+      ],
+      [
+        "Lien waivers",
+        "Check one waiver type and document list",
+        "Waiver Log tab with sub, type, amount, signature and notary status"
+      ],
+      [
+        "Onboarding score",
+        "Score one subcontractor packet",
+        "Subcontractor Register and COI & License Dates tabs with document checklist notes and gaps"
+      ],
+      [
+        "Draw package handoff",
+        "Copy one summary",
+        "Print-ready draw package checklist and one-page formula card"
+      ],
+      [
+        "Price",
+        "$0, forever",
+        "$19 one-time, no subscription"
+      ]
+    ],
+    "faqEyebrow": "Tracker questions",
+    "faqTitle": "A few things contractors ask before checkout.",
+    "faqs": [
+      {
+        "q": "Which spreadsheet apps will open the tracker?",
+        "a": "The tracker is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The starter is a plain .csv, and the draw checklist and formula card are PDFs. No macros or add-ins are required."
+      },
+      {
+        "q": "How many subcontractors can I track?",
+        "a": "The workbook ships with example rows for a small project and the formulas are row-based, so you can add subs up to the limits of your spreadsheet app. A 1–20 active-sub crew fits the layout comfortably."
+      },
+      {
+        "q": "Does the tracker verify insurance coverage or waiver legality?",
+        "a": "It records expiry dates, checks whether documents are on file and flags gaps. It does not interpret policy wording or state-specific lien waiver requirements. Confirm coverage with the broker and waiver language with your attorney."
+      },
+      {
+        "q": "Can I use it for progress billing and final closeout?",
+        "a": "Yes. Use the Draw & Retainage tab for progress draws and retainage, then switch the waiver type to final and add the final affidavit line for closeout. Keep the signed final waiver with the project records."
+      },
+      {
+        "q": "Does it handle change orders and backcharges?",
+        "a": "Yes. Approved change orders are added to the contract total, and backcharges can be deducted from the current draw. Both stay visible in the draw breakdown so the summary matches the check."
+      }
+    ],
+    "buyTitle": "Get the TradePacket Subcontractor Document Tracker Pack",
+    "buyLead": "Everything you need to track COIs, W-9s, licenses, draws and waivers — without a monthly subscription or a pile of half-built spreadsheets.",
+    "buyBullets": [
+      "4-tab register, expiry, draw and waiver workbook (.xlsx)",
+      "Subcontractor starter (.csv) plus two useful PDFs",
+      "Works offline, keeps forever, no monthly fees",
+      "14-day money-back guarantee"
+    ],
+    "buyKicker": "One-time payment",
+    "buyMicro": "Instant download · 4 files · Works offline"
+  },
+  "tools": [
+    {
+      "slug": "coi-expiry-checker",
+      "name": "COI & Trade License Expiry Checker",
+      "navLabel": "COI Expiry Checker",
+      "navHint": "Certificate and license window",
+      "cardTitle": "COI & Trade License Expiry Checker",
+      "cardDescription": "Check certificate and license expiry against the project end date and see the renewal date and compliance risk score.",
+      "cardCta": "Check a certificate",
+      "icon": "calendar",
+      "seoTitle": "COI & Trade License Expiry Checker (Free) | TradePacket",
+      "seoDescription": "Free COI expiry calculator for general contractors: compare certificate and license expiry with project end date and renewal lead time, and get a compliance risk score.",
+      "eyebrow": "Free compliance tool",
+      "heroTitle": "COI & Trade License Expiry Checker",
+      "heroLead": "See whether a subcontractor's insurance and license will survive the project — and when to request the renewal.",
+      "metaPills": [
+        "No sign-up",
+        "Project-end check",
+        "Works on mobile"
+      ],
+      "intro": "A certificate can be current today and still expire before the final draw. This checker compares COI and license days remaining with the project horizon and renewal lead time, then flags coverage gaps and a simple compliance risk score.",
+      "formulaTitle": "How the expiry check works",
+      "formulaLead": "The earliest expiry drives the renewal date. The project gap tells you whether the sub will run out of coverage before closeout.",
+      "formulas": [
+        {
+          "label": "Soonest expiry",
+          "code": "Minimum(COI days remaining, License days remaining)",
+          "note": "The first document to expire sets the renewal clock."
+        },
+        {
+          "label": "Renew-by date",
+          "code": "Soonest expiry − Renewal lead days",
+          "note": "A 30-day lead window gives the broker time to issue a new certificate."
+        },
+        {
+          "label": "Project coverage gap",
+          "code": "Soonest expiry − Project days remaining",
+          "note": "A negative number means the document expires before the project ends."
+        },
+        {
+          "label": "Risk score",
+          "code": "Expiry points + Missing endorsement points + Missing waiver points",
+          "note": "The score is a prioritization aid, not a legal coverage opinion."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "COI days remaining",
+            "Policy expiration minus today",
+            "42 days"
+          ],
+          [
+            "License days remaining",
+            "Trade license expiration minus today",
+            "128 days"
+          ],
+          [
+            "Project days remaining",
+            "Substantial completion minus today",
+            "75 days"
+          ],
+          [
+            "Soonest expiry",
+            "MIN(42, 128)",
+            "42 days"
+          ],
+          [
+            "Renew-by date",
+            "42 − 30 day lead",
+            "12 days"
+          ],
+          [
+            "Project gap",
+            "42 − 75",
+            "−33 days"
+          ],
+          [
+            "COI points",
+            "Expires within 30 days",
+            "25 points"
+          ],
+          [
+            "License points",
+            "More than 60 days remaining",
+            "0 points"
+          ],
+          [
+            "Risk score",
+            "25 + missing endorsement 15 + missing waiver 10",
+            "50%"
+          ]
+        ]
+      },
+      "howToTitle": "How to check a subcontractor certificate before mobilization",
+      "steps": [
+        "Ask the sub for the certificate that names your company as additional insured and confirms the policy dates and coverage limits.",
+        "Record days remaining on the COI and the trade license from today's date; do not rely on the issue date printed at the top.",
+        "Enter the days remaining on the project schedule, or the days until the sub's last scheduled work.",
+        "Set a renewal lead window, typically 30 days, so the broker has time to issue a new certificate before expiry.",
+        "If the project gap is negative, hold the draw or require a renewed certificate before the sub continues work."
+      ],
+      "notes": [
+        {
+          "heading": "A COI is a snapshot, not a guarantee",
+          "body": "The certificate shows the policy dates and coverages as of the date it was issued. It does not prove the premium was paid or that the policy will not be cancelled. For higher-risk trades, ask the broker for a policy-based certificate or verify coverage directly; the tracker keeps the dates visible so you know when to ask again."
+        },
+        {
+          "heading": "Expiry before closeout is the expensive gap",
+          "body": "A certificate that expires during the final month of a project is easy to miss because the sub is already on site. The project-gap line catches that. If the gap is negative, request the renewal while the crew is still working, not after the final invoice arrives."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What should I do if a COI expires before the project ends?",
+          "a": "Request a renewal certificate from the broker before the expiry date and hold the next draw if the sub cannot provide proof of continuing coverage. Document the request and the date it was made."
+        },
+        {
+          "q": "How many days before expiry should I request a renewal?",
+          "a": "A 30-day lead window is practical for most small contractors. Some brokers need less, but 30 days gives time to review the new certificate and catch a missing additional-insured endorsement."
+        },
+        {
+          "q": "Is the risk score an insurance or legal opinion?",
+          "a": "No. It is a prioritization score based on the dates and checklist items you enter. Confirm actual coverage, endorsements and license status with the broker and the licensing authority."
+        }
+      ],
+      "calc": {
+        "title": "COI & Trade License Expiry Checker",
+        "subtitle": "Expiry dates, project horizon, renewal date and risk score.",
+        "kicker": "Expiry check",
+        "note": "Enter days remaining from today. The score is a prioritization aid, not a legal coverage opinion.",
+        "presets": [
+          {
+            "key": "short-coi",
+            "label": "42-day COI · 75-day project",
+            "values": {
+              "coiDaysRemaining": 42,
+              "licenseDaysRemaining": 128,
+              "projectDaysRemaining": 75,
+              "renewalLeadDays": 30,
+              "additionalInsured": true,
+              "waiverOnFile": false
+            }
+          },
+          {
+            "key": "expired-coi",
+            "label": "Expired COI · urgent",
+            "values": {
+              "coiDaysRemaining": -5,
+              "licenseDaysRemaining": 60,
+              "projectDaysRemaining": 45,
+              "renewalLeadDays": 30,
+              "additionalInsured": false,
+              "waiverOnFile": false
+            }
+          },
+          {
+            "key": "clean-file",
+            "label": "Clean file · long runway",
+            "values": {
+              "coiDaysRemaining": 210,
+              "licenseDaysRemaining": 400,
+              "projectDaysRemaining": 90,
+              "renewalLeadDays": 30,
+              "additionalInsured": true,
+              "waiverOnFile": true
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "coiDaysRemaining",
+            "label": "COI days remaining",
+            "type": "number",
+            "default": 42,
+            "min": -365,
+            "step": 1,
+            "unit": "days",
+            "hint": "Use the current policy expiration date"
+          },
+          {
+            "key": "licenseDaysRemaining",
+            "label": "License days remaining",
+            "type": "number",
+            "default": 128,
+            "min": -365,
+            "step": 1,
+            "unit": "days"
+          },
+          {
+            "key": "projectDaysRemaining",
+            "label": "Project days remaining",
+            "type": "number",
+            "default": 75,
+            "min": 0,
+            "step": 1,
+            "unit": "days"
+          },
+          {
+            "key": "renewalLeadDays",
+            "label": "Renewal lead days",
+            "type": "number",
+            "default": 30,
+            "min": 0,
+            "max": 90,
+            "step": 5,
+            "unit": "days"
+          },
+          {
+            "key": "additionalInsured",
+            "label": "Additional insured confirmed",
+            "type": "checkbox",
+            "default": true,
+            "hint": "Certificate names your company as additional insured."
+          },
+          {
+            "key": "waiverOnFile",
+            "label": "Lien waiver on file",
+            "type": "checkbox",
+            "default": false,
+            "hint": "Current waiver or waiver template is on file."
+          }
+        ],
+        "compute": "var coi=Number(v.coiDaysRemaining);var license=Number(v.licenseDaysRemaining);var project=Math.max(0,Number(v.projectDaysRemaining));var lead=Math.max(0,Number(v.renewalLeadDays));var soonest=Math.min(coi,license);var projectGap=soonest-project;var renewBy=soonest-lead;var risk=0;if(coi<0){risk+=40;}else if(coi<30){risk+=25;}else if(coi<60){risk+=10;}if(license<0){risk+=30;}else if(license<60){risk+=15;}else if(license<90){risk+=5;}if(!v.additionalInsured){risk+=15;}if(!v.waiverOnFile){risk+=10;}risk=Math.min(100,risk);return {soonestExpiryDays:soonest,renewByDays:renewBy,projectGapDays:projectGap,riskScore:risk,coiDays:coi,licenseDays:license,projectDays:project,renewalLeadDays:lead};",
+        "results": [
+          {
+            "key": "soonestExpiryDays",
+            "label": "Soonest expiry",
+            "format": "integer",
+            "sub": "Earliest of COI and license"
+          },
+          {
+            "key": "renewByDays",
+            "label": "Renew by",
+            "format": "integer",
+            "sub": "Days from today to request renewal"
+          },
+          {
+            "key": "projectGapDays",
+            "label": "Project coverage gap",
+            "format": "integer",
+            "sub": "Negative means expiry before project end"
+          },
+          {
+            "key": "riskScore",
+            "label": "Risk score",
+            "format": "percent",
+            "digits": 0,
+            "sub": "Prioritization aid, not legal advice"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "coiDays",
+            "label": "COI days remaining",
+            "format": "integer"
+          },
+          {
+            "key": "licenseDays",
+            "label": "License days remaining",
+            "format": "integer"
+          },
+          {
+            "key": "projectDays",
+            "label": "Project days remaining",
+            "format": "integer"
+          },
+          {
+            "key": "renewalLeadDays",
+            "label": "Renewal lead window",
+            "format": "integer"
+          },
+          {
+            "key": "projectGapDays",
+            "label": "Project gap",
+            "format": "integer"
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.soonestExpiryDays < 0",
+            "level": "warn",
+            "text": "A certificate or license is already expired. Hold the sub's next draw until a current document is on file."
+          },
+          {
+            "when": "m.projectGapDays < 0 && m.soonestExpiryDays >= 0",
+            "level": "warn",
+            "text": "Coverage expires before the project ends. Request a renewal certificate before the expiry date."
+          },
+          {
+            "when": "v.renewalLeadDays < 30",
+            "level": "info",
+            "text": "A renewal lead window shorter than 30 days leaves little time for the broker to issue and review a new certificate."
+          },
+          {
+            "when": "m.riskScore === 0",
+            "level": "ok",
+            "text": "The file is current on these dates and checklist items. Recheck when a certificate renews or the project schedule moves."
+          }
+        ],
+        "copy": {
+          "title": "TRADEPACKET — COI EXPIRY CHECK",
+          "lines": [
+            "COI days remaining: {coiDaysRemaining} · license days remaining: {licenseDaysRemaining}",
+            "Project days remaining: {projectDaysRemaining} · renewal lead: {renewalLeadDays} days",
+            "Soonest expiry: {soonestExpiryDays} days · renew by: {renewByDays} days",
+            "Project coverage gap: {projectGapDays} days · risk score: {riskScore}%",
+            "Additional insured: {additionalInsured} · lien waiver on file: {waiverOnFile}"
+          ],
+          "footer": "Confirm coverage and license status with the broker and licensing authority. This is a tracking aid."
+        }
+      }
+    },
+    {
+      "slug": "retainage-payment-calculator",
+      "name": "Contractor Retainage & Draw Payment Calculator",
+      "navLabel": "Retainage & Draw Calculator",
+      "navHint": "Current draw and retainage",
+      "cardTitle": "Contractor Retainage & Draw Payment Calculator",
+      "cardDescription": "Calculate gross earned, retainage held, current draw and remaining contract balance from completion percentage.",
+      "cardCta": "Calculate a draw",
+      "icon": "wallet",
+      "seoTitle": "Contractor Retainage & Draw Payment Calculator (Free) | TradePacket",
+      "seoDescription": "Free retainage calculator for general contractors: enter contract value, change orders, percent complete, retainage, previous payments and backcharges to get the current draw and balance.",
+      "eyebrow": "Free draw tool",
+      "heroTitle": "Contractor Retainage & Draw Payment Calculator",
+      "heroLead": "Turn contract value, change orders and percent complete into a draw amount that matches the schedule.",
+      "metaPills": [
+        "No sign-up",
+        "Change orders included",
+        "Works on mobile"
+      ],
+      "intro": "Progress draws get messy when change orders, stored materials, previous payments and backcharges sit in different places. This calculator builds the gross earned amount, holds retainage, deducts previous payments and backcharges, and shows the current draw and remaining contract balance.",
+      "formulaTitle": "How the draw and retainage are calculated",
+      "formulaLead": "Start with the adjusted contract, apply completion, then separate retainage from the amount actually payable this draw.",
+      "formulas": [
+        {
+          "label": "Adjusted contract",
+          "code": "Base contract + Approved change orders",
+          "note": "Only approved change orders belong in the contract total."
+        },
+        {
+          "label": "Gross earned",
+          "code": "Adjusted contract × Work completed % + Stored materials",
+          "note": "Stored materials may be billed if the contract allows it."
+        },
+        {
+          "label": "Retainage held",
+          "code": "Adjusted contract × Work completed % × Retainage %",
+          "note": "Retainage is held on completed work, not on stored materials."
+        },
+        {
+          "label": "Current draw",
+          "code": "Gross earned − Retainage − Backcharges − Previous payments",
+          "note": "If the result is negative, the sub has already been paid ahead of earned work."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Base contract",
+            "Signed contract amount",
+            "$84,000"
+          ],
+          [
+            "Change orders",
+            "Approved additions",
+            "$6,200"
+          ],
+          [
+            "Adjusted contract",
+            "$84,000 + $6,200",
+            "$90,200"
+          ],
+          [
+            "Work completed",
+            "65% of adjusted contract",
+            "$58,630"
+          ],
+          [
+            "Stored materials",
+            "Billable materials on site",
+            "$2,400"
+          ],
+          [
+            "Gross earned",
+            "$58,630 + $2,400",
+            "$61,030"
+          ],
+          [
+            "Retainage at 10%",
+            "$58,630 × 10%",
+            "$5,863"
+          ],
+          [
+            "Previous payments",
+            "Draws 1 and 2",
+            "$38,000"
+          ],
+          [
+            "Current draw",
+            "$61,030 − $5,863 − $0 − $38,000",
+            "$17,167"
+          ]
+        ]
+      },
+      "howToTitle": "How to calculate a progress draw without double-paying",
+      "steps": [
+        "Start with the signed base contract and add only approved change orders; keep pending change orders out of the draw.",
+        "Enter the percentage of work completed from the site walk, not the sub's invoice alone.",
+        "Add stored materials only if the contract allows billing for them and you have verified they are on site and insured.",
+        "Apply the retainage percentage to completed work, then subtract previous payments and any backcharges.",
+        "Compare the current draw with the remaining contract balance, then attach the conditional waiver before releasing funds."
+      ],
+      "notes": [
+        {
+          "heading": "Retainage is not a discount",
+          "body": "Retainage is money earned but held until closeout or a later milestone. Keep it in a separate liability account or a clear tracker line so it does not get spent on the next project. When the final waiver and punch list are complete, release it deliberately."
+        },
+        {
+          "heading": "Negative draws are a warning, not a rounding error",
+          "body": "If the formula returns a negative current draw, previous payments exceed the value of work completed after retainage and backcharges. That can happen with an early mobilization payment or a billing error. Resolve it before the next draw rather than carrying it forward as a mystery."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Should retainage be calculated before or after change orders?",
+          "a": "Retainage generally applies to the full adjusted contract value, including approved change orders, unless the change order says otherwise. This calculator applies the retainage percentage to completed work on the adjusted contract."
+        },
+        {
+          "q": "Can I bill for stored materials?",
+          "a": "Only if the contract allows it and the materials are stored securely, insured and identified for the project. The calculator adds stored materials to gross earned but keeps retainage on completed work only."
+        },
+        {
+          "q": "What is the difference between gross earned and current draw?",
+          "a": "Gross earned is the value of work completed plus billable stored materials. Current draw is what remains to pay this period after retainage, backcharges and previous payments."
+        }
+      ],
+      "calc": {
+        "title": "Contractor Retainage & Draw Payment Calculator",
+        "subtitle": "Contract, change orders, completion and retainage to the current draw.",
+        "kicker": "Progress draw",
+        "note": "Use approved change orders only. Confirm the retainage rate and stored-material rules in the subcontract.",
+        "presets": [
+          {
+            "key": "kitchen-remodel",
+            "label": "Kitchen remodel · Draw 3",
+            "values": {
+              "contractValue": 84000,
+              "approvedChangeOrders": 6200,
+              "workCompletedPct": 65,
+              "retainagePct": 10,
+              "previousPayments": 38000,
+              "materialsStored": 2400,
+              "backcharges": 0
+            }
+          },
+          {
+            "key": "roof-replacement",
+            "label": "Roof replacement · Draw 2",
+            "values": {
+              "contractValue": 32500,
+              "approvedChangeOrders": 1800,
+              "workCompletedPct": 80,
+              "retainagePct": 10,
+              "previousPayments": 16000,
+              "materialsStored": 0,
+              "backcharges": 450
+            }
+          },
+          {
+            "key": "tenant-buildout",
+            "label": "Tenant buildout · Draw 4",
+            "values": {
+              "contractValue": 156000,
+              "approvedChangeOrders": 12400,
+              "workCompletedPct": 92,
+              "retainagePct": 5,
+              "previousPayments": 118000,
+              "materialsStored": 0,
+              "backcharges": 1200
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "contractValue",
+            "label": "Base contract",
+            "type": "number",
+            "default": 84000,
+            "min": 0,
+            "step": 500,
+            "prefix": "$"
+          },
+          {
+            "key": "approvedChangeOrders",
+            "label": "Approved change orders",
+            "type": "number",
+            "default": 6200,
+            "min": 0,
+            "step": 100,
+            "prefix": "$"
+          },
+          {
+            "key": "workCompletedPct",
+            "label": "Work completed",
+            "type": "range",
+            "default": 65,
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "retainagePct",
+            "label": "Retainage",
+            "type": "range",
+            "default": 10,
+            "min": 0,
+            "max": 20,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "previousPayments",
+            "label": "Previous payments",
+            "type": "number",
+            "default": 38000,
+            "min": 0,
+            "step": 500,
+            "prefix": "$"
+          },
+          {
+            "key": "materialsStored",
+            "label": "Stored materials",
+            "type": "number",
+            "default": 2400,
+            "min": 0,
+            "step": 100,
+            "prefix": "$",
+            "hint": "Only if the contract allows billing stored materials"
+          },
+          {
+            "key": "backcharges",
+            "label": "Backcharges",
+            "type": "number",
+            "default": 0,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          }
+        ],
+        "compute": "var base=Math.max(0,Number(v.contractValue));var co=Math.max(0,Number(v.approvedChangeOrders));var totalContract=base+co;var pct=Math.min(100,Math.max(0,Number(v.workCompletedPct)));var completedValue=totalContract*pct/100;var stored=Math.max(0,Number(v.materialsStored));var grossEarned=completedValue+stored;var retainagePct=Math.min(100,Math.max(0,Number(v.retainagePct)));var retainage=completedValue*retainagePct/100;var previous=Math.max(0,Number(v.previousPayments));var back=Math.max(0,Number(v.backcharges));var netEarned=grossEarned-retainage-back;var currentDraw=netEarned-previous;var balanceToFinish=Math.max(0,totalContract-completedValue);return {currentDraw:currentDraw,retainageHeld:retainage,balanceToFinish:balanceToFinish,netEarned:netEarned,totalContract:totalContract,completedValue:completedValue,grossEarned:grossEarned,previousPayments:previous,backcharges:back,storedMaterials:stored};",
+        "results": [
+          {
+            "key": "currentDraw",
+            "label": "Current draw",
+            "format": "currency",
+            "digits": 0,
+            "sub": "After retainage, backcharges and previous payments"
+          },
+          {
+            "key": "retainageHeld",
+            "label": "Retainage held",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Held on completed work"
+          },
+          {
+            "key": "balanceToFinish",
+            "label": "Balance to finish",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Remaining uncompleted contract value"
+          },
+          {
+            "key": "netEarned",
+            "label": "Net earned to date",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Gross earned less retainage and backcharges"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "totalContract",
+            "label": "Adjusted contract",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "completedValue",
+            "label": "Completed work value",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "grossEarned",
+            "label": "Gross earned",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "retainageHeld",
+            "label": "Retainage held",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "previousPayments",
+            "label": "Previous payments",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "backcharges",
+            "label": "Backcharges",
+            "format": "currency",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.currentDraw < 0",
+            "level": "warn",
+            "text": "The current draw is negative. Previous payments may exceed earned work, or a backcharge may be larger than this period's billing."
+          },
+          {
+            "when": "v.workCompletedPct === 100 && v.retainagePct > 0",
+            "level": "info",
+            "text": "Work is complete but retainage is still held. Release it only after the final waiver and punch list are closed."
+          },
+          {
+            "when": "v.materialsStored > 0",
+            "level": "info",
+            "text": "Stored materials are included in gross earned. Confirm they are on site, insured and allowed by the subcontract."
+          },
+          {
+            "when": "m.currentDraw >= 0",
+            "level": "ok",
+            "text": "Attach the conditional waiver for this draw amount before releasing the check."
+          }
+        ],
+        "copy": {
+          "title": "TRADEPACKET — RETAINAGE & DRAW",
+          "lines": [
+            "Contract: {contractValue} + change orders {approvedChangeOrders} = {totalContract}",
+            "Work completed: {workCompletedPct}% · stored materials: {materialsStored}",
+            "Gross earned: {grossEarned} · retainage at {retainagePct}%: {retainageHeld}",
+            "Previous payments: {previousPayments} · backcharges: {backcharges}",
+            "Current draw: {currentDraw} · balance to finish: {balanceToFinish}"
+          ],
+          "footer": "Confirm the subcontract retainage terms and stored-material rules before releasing funds."
+        }
+      }
+    },
+    {
+      "slug": "compliance-readiness-scorer",
+      "name": "Subcontractor Onboarding Compliance Scorer",
+      "navLabel": "Compliance Readiness Scorer",
+      "navHint": "Document checklist score",
+      "cardTitle": "Subcontractor Onboarding Compliance Scorer",
+      "cardDescription": "Score a subcontractor's onboarding packet from COI, W-9, license, safety and waiver documents, then see the gaps.",
+      "cardCta": "Score a sub packet",
+      "icon": "scale",
+      "seoTitle": "Subcontractor Onboarding Compliance Scorer (Free) | TradePacket",
+      "seoDescription": "Free subcontractor compliance checklist scorer: weight COI, W-9, license, workers comp, safety, subcontract and lien waiver documents and see the missing items.",
+      "eyebrow": "Free onboarding tool",
+      "heroTitle": "Subcontractor Onboarding Compliance Scorer",
+      "heroLead": "Turn a stack of onboarding documents into a score and a short list of what is still missing.",
+      "metaPills": [
+        "No sign-up",
+        "Weighted checklist",
+        "Works on mobile"
+      ],
+      "intro": "Onboarding is where a bad file becomes a bad payment. This scorer gives each required document a weight, deducts for stale packets and missing signatures, and returns a compliance score plus the count of missing items so you know what to chase first.",
+      "formulaTitle": "How the compliance score is built",
+      "formulaLead": "Each document carries a weight based on its role in protecting the project. Missing items reduce the score; stale packets and missing signatures add a penalty.",
+      "formulas": [
+        {
+          "label": "Document points",
+          "code": "Sum of weights for every document checked",
+          "note": "COI, W-9, license, workers comp, subcontract, waiver, safety and endorsements carry the weights."
+        },
+        {
+          "label": "Packet age penalty",
+          "code": "10 points if packet is older than 90 days, else 0",
+          "note": "Old certificates and tax forms should be refreshed before mobilization."
+        },
+        {
+          "label": "Signature penalty",
+          "code": "Missing signatures × 5 points",
+          "note": "An unsigned subcontract or waiver is not a completed document."
+        },
+        {
+          "label": "Final score",
+          "code": "Max(0, Document points − Age penalty − Signature penalty)",
+          "note": "Use the score to prioritize follow-up, not as a contract approval."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "COI current",
+            "15 points",
+            "15"
+          ],
+          [
+            "W-9 on file",
+            "10 points",
+            "10"
+          ],
+          [
+            "Trade license current",
+            "10 points",
+            "10"
+          ],
+          [
+            "Workers comp",
+            "12 points",
+            "12"
+          ],
+          [
+            "Signed subcontract",
+            "12 points",
+            "12"
+          ],
+          [
+            "Lien waiver",
+            "8 points",
+            "0"
+          ],
+          [
+            "Safety orientation",
+            "8 points",
+            "8"
+          ],
+          [
+            "Additional insured",
+            "8 points",
+            "8"
+          ],
+          [
+            "Bond on file",
+            "7 points",
+            "7"
+          ],
+          [
+            "Emergency contact",
+            "10 points",
+            "10"
+          ],
+          [
+            "Base score",
+            "Sum of checked document weights (waiver missing)",
+            "92"
+          ],
+          [
+            "Age penalty",
+            "Packet older than 90 days",
+            "−10"
+          ],
+          [
+            "Signature penalty",
+            "1 missing signature × 5",
+            "−5"
+          ],
+          [
+            "Final score",
+            "92 − 10 − 5",
+            "77"
+          ]
+        ]
+      },
+      "howToTitle": "How to onboard a subcontractor with fewer surprises",
+      "steps": [
+        "Collect the certificate of insurance, W-9, trade license, workers compensation and signed subcontract before the sub mobilizes.",
+        "Confirm the certificate names your company as additional insured and check the expiry date against the project schedule.",
+        "Collect the safety orientation record, lien waiver template and any bond or emergency contact your project requires.",
+        "Enter the packet age and count missing signatures; an unsigned document should be treated as missing.",
+        "If the score is below your threshold, send the short list of missing items and hold the first draw until they arrive."
+      ],
+      "notes": [
+        {
+          "heading": "Onboarding is a gate, not a welcome email",
+          "body": "The best time to catch a missing W-9 or an expired license is before the crew starts. A scored checklist gives the project manager a clear yes or no instead of a vague feeling that the paperwork is probably fine."
+        },
+        {
+          "heading": "Keep the score as a snapshot",
+          "body": "A packet that scored 92 in March can drop to 60 in June when the COI expires. Date the score and re-run it before each draw or when a certificate renews. The score is a current-state check, not a permanent label for the subcontractor."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is a good compliance score?",
+          "a": "Treat 85 or above as ready to mobilize, 70–84 as ready with a short follow-up list, and below 70 as a hold until critical documents arrive. Adjust the threshold to your contract and lender requirements."
+        },
+        {
+          "q": "Which documents matter most?",
+          "a": "COI, workers compensation, license and a signed subcontract carry the highest weights because they protect the project from the largest exposures. W-9 and lien waiver matter for payment and closeout."
+        },
+        {
+          "q": "Can I customize the weights for my projects?",
+          "a": "Yes. The free scorer uses a practical default weighting. The pro tracker keeps the same checklist structure in a spreadsheet so you can adjust weights or add project-specific documents."
+        }
+      ],
+      "calc": {
+        "title": "Subcontractor Onboarding Compliance Scorer",
+        "subtitle": "Weighted document checklist, age penalty and signature gap.",
+        "kicker": "Onboarding score",
+        "note": "The score is a prioritization aid. Confirm insurance and license status with the broker and licensing authority.",
+        "presets": [
+          {
+            "key": "new-sub",
+            "label": "New sub · first packet",
+            "values": {
+              "coiCurrent": true,
+              "w9OnFile": true,
+              "licenseCurrent": true,
+              "workersComp": true,
+              "signedSubcontract": false,
+              "lienWaiver": false,
+              "safetyOrientation": false,
+              "additionalInsured": true,
+              "bondOnFile": false,
+              "emergencyContact": true,
+              "docAgeDays": 14,
+              "missingSignatures": 1
+            }
+          },
+          {
+            "key": "almost-ready",
+            "label": "Almost ready · 2 gaps",
+            "values": {
+              "coiCurrent": true,
+              "w9OnFile": true,
+              "licenseCurrent": true,
+              "workersComp": true,
+              "signedSubcontract": true,
+              "lienWaiver": true,
+              "safetyOrientation": true,
+              "additionalInsured": true,
+              "bondOnFile": false,
+              "emergencyContact": true,
+              "docAgeDays": 105,
+              "missingSignatures": 0
+            }
+          },
+          {
+            "key": "expired-coi",
+            "label": "Expired COI · hold",
+            "values": {
+              "coiCurrent": false,
+              "w9OnFile": true,
+              "licenseCurrent": true,
+              "workersComp": true,
+              "signedSubcontract": true,
+              "lienWaiver": false,
+              "safetyOrientation": true,
+              "additionalInsured": false,
+              "bondOnFile": false,
+              "emergencyContact": true,
+              "docAgeDays": 45,
+              "missingSignatures": 0
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "coiCurrent",
+            "label": "COI current",
+            "type": "checkbox",
+            "default": true,
+            "hint": "Certificate is current and names your company."
+          },
+          {
+            "key": "w9OnFile",
+            "label": "W-9 on file",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "licenseCurrent",
+            "label": "Trade license current",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "workersComp",
+            "label": "Workers comp verified",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "signedSubcontract",
+            "label": "Subcontract signed",
+            "type": "checkbox",
+            "default": false
+          },
+          {
+            "key": "lienWaiver",
+            "label": "Lien waiver template",
+            "type": "checkbox",
+            "default": false
+          },
+          {
+            "key": "safetyOrientation",
+            "label": "Safety orientation done",
+            "type": "checkbox",
+            "default": false
+          },
+          {
+            "key": "additionalInsured",
+            "label": "Additional insured",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "bondOnFile",
+            "label": "Bond on file",
+            "type": "checkbox",
+            "default": false
+          },
+          {
+            "key": "emergencyContact",
+            "label": "Emergency contact",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "docAgeDays",
+            "label": "Packet age",
+            "type": "number",
+            "default": 14,
+            "min": 0,
+            "max": 365,
+            "step": 1,
+            "unit": "days"
+          },
+          {
+            "key": "missingSignatures",
+            "label": "Missing signatures",
+            "type": "number",
+            "default": 1,
+            "min": 0,
+            "max": 10,
+            "step": 1
+          }
+        ],
+        "compute": "var items=[['coiCurrent',15],['w9OnFile',10],['licenseCurrent',10],['workersComp',12],['signedSubcontract',12],['lienWaiver',8],['safetyOrientation',8],['additionalInsured',8],['bondOnFile',7],['emergencyContact',10]];var base=0;var missing=0;for(var i=0;i<items.length;i++){var k=items[i][0];if(v[k]){base+=items[i][1];}else{missing+=1;}}var age=Math.max(0,Number(v.docAgeDays));var agePenalty=age>90?10:0;var sigs=Math.max(0,Math.round(Number(v.missingSignatures)));var signaturePenalty=Math.min(50,sigs*5);var score=Math.max(0,Math.min(100,base-agePenalty-signaturePenalty));var gapToFull=Math.max(0,100-score);return {score:score,missingItems:missing,gapToFull:gapToFull,docAgeDays:age,baseScore:base,agePenalty:agePenalty,signaturePenalty:signaturePenalty};",
+        "results": [
+          {
+            "key": "score",
+            "label": "Compliance score",
+            "format": "integer",
+            "sub": "Out of 100 after age and signature penalties"
+          },
+          {
+            "key": "missingItems",
+            "label": "Missing documents",
+            "format": "integer",
+            "sub": "Unchecked checklist items"
+          },
+          {
+            "key": "gapToFull",
+            "label": "Points to full score",
+            "format": "integer",
+            "sub": "100 minus current score"
+          },
+          {
+            "key": "docAgeDays",
+            "label": "Packet age",
+            "format": "integer",
+            "sub": "Days since the packet was collected"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "baseScore",
+            "label": "Document points",
+            "format": "integer"
+          },
+          {
+            "key": "agePenalty",
+            "label": "Age penalty",
+            "format": "integer"
+          },
+          {
+            "key": "signaturePenalty",
+            "label": "Signature penalty",
+            "format": "integer"
+          },
+          {
+            "key": "gapToFull",
+            "label": "Gap to full score",
+            "format": "integer"
+          },
+          {
+            "key": "missingItems",
+            "label": "Missing items",
+            "format": "integer"
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.score < 70",
+            "level": "warn",
+            "text": "The packet is below 70. Hold mobilization or the next draw until the critical documents are on file."
+          },
+          {
+            "when": "m.score >= 70 && m.score < 85",
+            "level": "info",
+            "text": "The sub is close to ready. Send the missing-items list and set a date to recheck before the first payment."
+          },
+          {
+            "when": "v.docAgeDays > 90",
+            "level": "warn",
+            "text": "The packet is more than 90 days old. Refresh the COI, license and W-9 before relying on this score."
+          },
+          {
+            "when": "m.score >= 85",
+            "level": "ok",
+            "text": "The packet is ready on these items. Date the score and rerun it when a certificate or project phase changes."
+          }
+        ],
+        "copy": {
+          "title": "TRADEPACKET — ONBOARDING COMPLIANCE SCORE",
+          "lines": [
+            "Document points: {baseScore} · age penalty: {agePenalty} · signature penalty: {signaturePenalty}",
+            "Final compliance score: {score}/100",
+            "Missing items: {missingItems} · gap to full score: {gapToFull}",
+            "Packet age: {docAgeDays} days · missing signatures: {missingSignatures}",
+            "COI: {coiCurrent} · W-9: {w9OnFile} · license: {licenseCurrent} · subcontract: {signedSubcontract}"
+          ],
+          "footer": "Use this score to prioritize follow-up. Confirm coverage and license status with the broker and licensing authority."
+        }
+      }
+    },
+    {
+      "slug": "lien-waiver-checklist",
+      "name": "Progress Billing & Lien Waiver Checklist",
+      "navLabel": "Lien Waiver Checklist",
+      "navHint": "Waiver and draw documents",
+      "cardTitle": "Progress Billing & Lien Waiver Checklist",
+      "cardDescription": "Check the waiver amount, retainage, notary and closeout documents needed before a progress or final draw.",
+      "cardCta": "Check a waiver",
+      "icon": "receipt",
+      "seoTitle": "Progress Billing & Lien Waiver Checklist Calculator (Free) | TradePacket",
+      "seoDescription": "Free lien waiver checklist and calculator for contractors: enter draw amount, retainage, waiver type and document status to see net payment, waiver amount and readiness percentage.",
+      "eyebrow": "Free draw package tool",
+      "heroTitle": "Progress Billing & Lien Waiver Checklist",
+      "heroLead": "Know the waiver amount and the documents still missing before the draw check is cut.",
+      "metaPills": [
+        "No sign-up",
+        "Progress + final",
+        "Works on mobile"
+      ],
+      "intro": "A lien waiver is only useful if it matches the entity, the project and the amount being paid. This calculator strips retainage from the draw, sets the waiver amount for conditional, progress or final waivers, and checks the document list so the package is complete before release.",
+      "formulaTitle": "How the waiver and draw are checked",
+      "formulaLead": "Start with the draw, remove retainage, then confirm the waiver amount and count the required documents.",
+      "formulas": [
+        {
+          "label": "Retainage on this draw",
+          "code": "Draw amount × Retainage % ÷ 100",
+          "note": "Retainage is typically held from each progress payment until closeout."
+        },
+        {
+          "label": "Net payment",
+          "code": "Draw amount − Retainage",
+          "note": "This is the amount the check should pay for the period."
+        },
+        {
+          "label": "Waiver amount",
+          "code": "Net payment for conditional or progress; gross draw for final",
+          "note": "Final waivers usually cover the full contract balance, not only the net check."
+        },
+        {
+          "label": "Document readiness",
+          "code": "Documents collected ÷ Documents required × 100",
+          "note": "Required documents include signed waiver, W-9, notary and final affidavit when applicable."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Draw amount",
+            "Progress billing for this period",
+            "$24,000"
+          ],
+          [
+            "Retainage at 10%",
+            "$24,000 × 10%",
+            "$2,400"
+          ],
+          [
+            "Net payment",
+            "$24,000 − $2,400",
+            "$21,600"
+          ],
+          [
+            "Waiver amount",
+            "Conditional progress waiver",
+            "$21,600"
+          ],
+          [
+            "Required documents",
+            "Waiver + W-9",
+            "2"
+          ],
+          [
+            "Notary required",
+            "Add one document",
+            "+1"
+          ],
+          [
+            "Collected",
+            "Waiver signed + W-9 on file",
+            "2"
+          ],
+          [
+            "Readiness",
+            "2 ÷ 3 × 100",
+            "66.7%"
+          ]
+        ]
+      },
+      "howToTitle": "How to assemble a draw package that does not bounce",
+      "steps": [
+        "Enter the draw amount from the approved billing and confirm the retainage percentage in the subcontract.",
+        "Choose the waiver type: conditional progress for a payment not yet received, progress for a paid period, or final for closeout.",
+        "Turn on notary if the project state or lender requires a notarized waiver, and check whether a final affidavit is needed.",
+        "Mark the signed waiver, W-9 and other documents as collected; the readiness percentage shows the gaps.",
+        "Compare the waiver amount with the net payment, then release the check only when the signed document matches the entity and project."
+      ],
+      "notes": [
+        {
+          "heading": "Conditional versus unconditional waivers",
+          "body": "A conditional waiver takes effect when the payment clears; an unconditional waiver can release lien rights even if the check bounces. Many subs prefer conditional waivers until funds are received. Use the form and language required for the project state and have your attorney review the template."
+        },
+        {
+          "heading": "The entity name must match",
+          "body": "A waiver signed by a sole proprietor when the contract is with an LLC, or a missing DBA name, can make the document useless. Compare the legal name on the subcontract, W-9 and waiver before the draw is released. The checklist is a reminder to check, not a substitute for review."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the difference between a conditional and unconditional waiver?",
+          "a": "A conditional waiver becomes effective when the specified payment clears. An unconditional waiver releases lien rights immediately, regardless of whether the check clears. Use the type required by the contract and state, and confirm with counsel for large draws."
+        },
+        {
+          "q": "Should the waiver amount include retainage?",
+          "a": "For conditional progress waivers, the waiver typically covers the amount being paid this period, net of retainage. For final waivers, the amount usually covers the full remaining contract balance, including retained funds being released."
+        },
+        {
+          "q": "Does every draw need a notary?",
+          "a": "Not usually. Notary requirements depend on state law, lender requirements and the form. Turn on the notary line when the project requires it; the readiness calculation will add the document to the required list."
+        }
+      ],
+      "calc": {
+        "title": "Progress Billing & Lien Waiver Checklist",
+        "subtitle": "Net payment, waiver amount and document readiness for a draw.",
+        "kicker": "Draw package",
+        "note": "Confirm waiver wording and notary requirements for the project state with your attorney or lender.",
+        "presets": [
+          {
+            "key": "progress-draw",
+            "label": "Progress draw · notarized",
+            "values": {
+              "drawAmount": 24000,
+              "retainagePct": 10,
+              "waiverType": "conditional",
+              "notaryRequired": true,
+              "waiverSigned": true,
+              "w9OnFile": true,
+              "notaryDone": false,
+              "finalAffidavit": false
+            }
+          },
+          {
+            "key": "final-closeout",
+            "label": "Final closeout draw",
+            "values": {
+              "drawAmount": 18400,
+              "retainagePct": 10,
+              "waiverType": "final",
+              "notaryRequired": true,
+              "waiverSigned": true,
+              "w9OnFile": true,
+              "notaryDone": true,
+              "finalAffidavit": false
+            }
+          },
+          {
+            "key": "simple-progress",
+            "label": "Simple progress · no notary",
+            "values": {
+              "drawAmount": 9800,
+              "retainagePct": 5,
+              "waiverType": "progress",
+              "notaryRequired": false,
+              "waiverSigned": false,
+              "w9OnFile": true,
+              "notaryDone": false,
+              "finalAffidavit": false
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "drawAmount",
+            "label": "Draw amount",
+            "type": "number",
+            "default": 24000,
+            "min": 0,
+            "step": 100,
+            "prefix": "$"
+          },
+          {
+            "key": "retainagePct",
+            "label": "Retainage",
+            "type": "range",
+            "default": 10,
+            "min": 0,
+            "max": 20,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "waiverType",
+            "label": "Waiver type",
+            "type": "select",
+            "default": "conditional",
+            "options": [
+              {
+                "value": "conditional",
+                "label": "Conditional progress"
+              },
+              {
+                "value": "progress",
+                "label": "Progress"
+              },
+              {
+                "value": "final",
+                "label": "Final"
+              }
+            ]
+          },
+          {
+            "key": "notaryRequired",
+            "label": "Notary required",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "waiverSigned",
+            "label": "Waiver signed",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "w9OnFile",
+            "label": "W-9 on file",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "notaryDone",
+            "label": "Notary completed",
+            "type": "checkbox",
+            "default": false
+          },
+          {
+            "key": "finalAffidavit",
+            "label": "Final affidavit signed",
+            "type": "checkbox",
+            "default": false
+          }
+        ],
+        "compute": "var draw=Math.max(0,Number(v.drawAmount));var retPct=Math.min(100,Math.max(0,Number(v.retainagePct)));var retainage=draw*retPct/100;var netPayment=draw-retainage;var waiverAmount=v.waiverType==='final'?draw:netPayment;var required=2+(v.notaryRequired?1:0)+(v.waiverType==='final'?1:0);var complete=(v.waiverSigned?1:0)+(v.w9OnFile?1:0)+((v.notaryRequired&&v.notaryDone)?1:0)+((v.waiverType==='final'&&v.finalAffidavit)?1:0);complete=Math.min(required,complete);var readinessPct=required>0?complete/required*100:100;return {netPayment:netPayment,retainageHeld:retainage,waiverAmount:waiverAmount,readinessPct:readinessPct,docsComplete:complete,docsRequired:required,drawAmount:draw};",
+        "results": [
+          {
+            "key": "netPayment",
+            "label": "Net payment",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Draw amount less retainage"
+          },
+          {
+            "key": "waiverAmount",
+            "label": "Waiver amount",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Matches the selected waiver type"
+          },
+          {
+            "key": "retainageHeld",
+            "label": "Retainage held",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Held from this draw"
+          },
+          {
+            "key": "readinessPct",
+            "label": "Document readiness",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Collected documents ÷ required documents"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "drawAmount",
+            "label": "Draw amount",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "retainageHeld",
+            "label": "Retainage held",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "netPayment",
+            "label": "Net payment",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "docsComplete",
+            "label": "Documents collected",
+            "format": "integer"
+          },
+          {
+            "key": "docsRequired",
+            "label": "Documents required",
+            "format": "integer"
+          },
+          {
+            "key": "waiverAmount",
+            "label": "Waiver amount",
+            "format": "currency",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.readinessPct < 100",
+            "level": "warn",
+            "text": "The draw package is missing at least one required document. Hold the check until the signed waiver and supporting forms are complete."
+          },
+          {
+            "when": "v.waiverType === 'final' && !v.finalAffidavit",
+            "level": "warn",
+            "text": "A final waiver usually needs a final affidavit or release. Collect it before releasing the final payment."
+          },
+          {
+            "when": "v.waiverType === 'final' && v.waiverSigned",
+            "level": "info",
+            "text": "The final waiver amount covers the gross draw. Confirm it matches the remaining contract balance and retained funds."
+          },
+          {
+            "when": "m.readinessPct >= 100",
+            "level": "ok",
+            "text": "The document checklist is complete for this draw. Confirm the legal entity name and project address on the signed waiver."
+          }
+        ],
+        "copy": {
+          "title": "TRADEPACKET — LIEN WAIVER CHECKLIST",
+          "lines": [
+            "Draw: {drawAmount} · retainage: {retainageHeld} · net payment: {netPayment}",
+            "Waiver type: {waiverType} · waiver amount: {waiverAmount}",
+            "Documents: {docsComplete} of {docsRequired} collected · readiness: {readinessPct}%",
+            "Notary required: {notaryRequired} · waiver signed: {waiverSigned} · W-9 on file: {w9OnFile}"
+          ],
+          "footer": "Confirm waiver form, notary and affidavit requirements for the project state before releasing funds."
+        }
+      }
+    }
+  ],
+  "keywords": [
+    "subcontractor coi tracking spreadsheet",
+    "certificate of insurance expiry tracker",
+    "w9 compliance checklist template",
+    "subcontractor onboarding compliance tracker",
+    "retainage calculation spreadsheet",
+    "contractor draw payment schedule template",
+    "lien waiver tracking spreadsheet",
+    "coi expiration notice template",
+    "subcontractor document checklist excel",
+    "construction compliance tracker small contractor",
+    "retainage release calculator",
+    "subcontractor w9 tracker",
+    "lien waiver checklist construction",
+    "coi additional insured tracking",
+    "progress billing and retainage template"
+  ],
+  "guides": [
+    "subcontractor-coi-w9-tracking",
+    "retainage-draw-lien-waiver-guide"
+  ]
+}
