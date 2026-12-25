@@ -6,7 +6,7 @@
   "tagline": "Subcontractor COI, W-9 & Compliance Tracking",
   "siteUrl": "https://tradepacket.github.io",
   "basePath": "",
-  "ga4MeasurementId": "",
+  "ga4MeasurementId": "G-46WBQ88YC9",
   "priceUsd": 19,
   "checkoutUrl": "https://www.creem.io/payment/prod_3sxxIlo0bPzLvSpsfLqsuY",
   "supportEmail": "lshizhen56@gmail.com",
@@ -1912,5 +1912,7 @@
   "guides": [
     "subcontractor-coi-w9-tracking",
     "retainage-draw-lien-waiver-guide"
-  ]
+  ],
+  "ga4PropertyId": "571618927",
+  "gscVerification": "9umnhZiKDB9FhoJ5s39AcPWC6lGtesngOYpNX484Cco"
 }
